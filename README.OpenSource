@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "flac",
+        "License": "BSD-3-Clause",
+        "License File": "COPYING.Xiph",
+        "Version Number": "1.4.2",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/chromium/deps/flac.git@807e251d9f8c5dd6059e547931e9c6a4251967af",
+        "Description": "第三方软件flac，无损音频压缩编码库"
+    }
+]
